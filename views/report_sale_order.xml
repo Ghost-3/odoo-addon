@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_saleorder_document_inherit_new_field" inherit_id="sale.report_saleorder_document">
+        <xpath expr="//table[hasclass('o_main_table')]" position="before">
+            <div class="mb-3">
+                <t t-if="doc.new_field">
+                    <strong>New Field:</strong>
+                    <p class="m-0" t-esc="doc.new_field"/>
+                </t>
+                <t t-else="">
+                    <p class="m-0"><strong>Поле New Field пустое!!!</strong></p>
+                </t>
+            </div>
+        </xpath>
+    </template>
+</odoo>
